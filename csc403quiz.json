@@ -1,0 +1,833 @@
+{
+  "questions": [
+
+     {
+      "id": 1,
+      "topic": "Language Categories",
+      "question": "Which of the following statements accurately describes the fundamental difference between imperative languages and functional languages?",
+      "options": {
+        "A": "Imperative languages use assignment statements to change variable values while functional languages achieve effects through expression evaluation and function application",
+        "B": "Functional languages rely heavily on assignment statements while imperative languages avoid them",
+        "C": "Imperative languages are goal-oriented while functional languages specify algorithms in strict order",
+        "D": "Functional languages emphasize data modification while imperative languages focus on pure functions"
+      },
+      "correct_answer": "A",
+      "page": 1,
+      "explanation": "Imperative languages achieve effects by changing variable values through assignment statements, whereas functional languages use expression evaluation and function application without assignment statements."
+    },
+    {
+      "id": 2,
+      "topic": "Language Categories",
+      "question": "What characteristic distinguishes logic programming languages like Prolog from imperative languages?",
+      "options": {
+        "A": "They specify rules in no particular order rather than specifying algorithms sequentially",
+        "B": "They use extensive assignment statements for variable modification",
+        "C": "They emphasize strict algorithmic step-by-step execution",
+        "D": "They focus exclusively on mathematical function evaluation"
+      },
+      "correct_answer": "A",
+      "page": 1,
+      "explanation": "Logic programming languages specify rules in no particular order, unlike imperative languages that specify algorithms in a particular sequence."
+    },
+    {
+      "id": 3,
+      "topic": "Syntax and Semantics",
+      "question": "In the context of programming language description, what is the precise relationship between syntax and semantics?",
+      "options": {
+        "A": "Syntax deals with the form of expressions and statements while semantics deals with their meaning",
+        "B": "Syntax defines the meaning of program constructs while semantics defines their structure",
+        "C": "Syntax and semantics are interchangeable terms for the same concept",
+        "D": "Syntax applies only to high-level languages while semantics applies to machine code"
+      },
+      "correct_answer": "A",
+      "page": 2,
+      "explanation": "Syntax refers to the form/structure of language elements, while semantics refers to their meaning and behavior when executed."
+    },
+    {
+      "id": 4,
+      "topic": "Lexical Analysis",
+      "question": "Considering the C++ statement 'index = 2 * count + 17;', which of the following correctly identifies the tokens and lexemes?",
+      "options": {
+        "A": "Lexeme 'index' corresponds to token 'Identifier', lexeme '2' corresponds to token 'Int_literal'",
+        "B": "Lexeme '=' corresponds to token 'Assignment', lexeme '*' corresponds to token 'Asterisk'",
+        "C": "Lexeme '17' corresponds to token 'Number', lexeme ';' corresponds to token 'Terminator'",
+        "D": "All lexemes are tokens and vice versa in lexical analysis"
+      },
+      "correct_answer": "A",
+      "page": 3,
+      "explanation": "Tokens represent categories of lexemes. 'index' is a lexeme of token type 'Identifier', '2' is a lexeme of token type 'Int_literal'."
+    },
+    {
+      "id": 5,
+      "topic": "Formal Language Definition",
+      "question": "What is the fundamental difference between recognition and generation as methods for formally defining languages?",
+      "options": {
+        "A": "Recognition devices determine if strings belong to a language while generators produce language sentences",
+        "B": "Recognition creates new language constructs while generation validates existing ones",
+        "C": "Recognition is used only for natural languages while generation is for programming languages",
+        "D": "They are identical processes with different names"
+      },
+      "correct_answer": "A",
+      "page": 4,
+      "explanation": "Recognition involves devices that read strings and determine membership in a language, while generation involves devices that produce valid sentences of the language."
+    },
+    {
+      "id": 6,
+      "topic": "BNF Grammar",
+      "question": "In the BNF production rule <identifier>::=<letter>|<identifier><digit>|<identifier><letter>, what type of recursion is demonstrated and why?",
+      "options": {
+        "A": "Left recursion because the nonterminal being defined appears as the leftmost symbol in the right part",
+        "B": "Right recursion because the nonterminal appears on the right side",
+        "C": "Center recursion because the nonterminal appears in the middle",
+        "D": "No recursion is present in this production rule"
+      },
+      "correct_answer": "A",
+      "page": 7,
+      "explanation": "This is left recursion because <identifier> being defined appears as the leftmost symbol in the alternative right parts <identifier><digit> and <identifier><letter>."
+    },
+    {
+      "id": 7,
+      "topic": "Derivation Trees",
+      "question": "In the derivation of identifier 'chr' from the BNF grammar, what is the significance of replacing the leftmost nonterminal at each stage?",
+      "options": {
+        "A": "It demonstrates leftmost derivation which is systematic and helps build parse trees predictably",
+        "B": "It shows rightmost derivation which is preferred for efficiency",
+        "C": "It indicates ambiguous grammar that can derive the same string multiple ways",
+        "D": "It proves the grammar is context-sensitive rather than context-free"
+      },
+      "correct_answer": "A",
+      "page": 6,
+      "explanation": "Replacing the leftmost nonterminal demonstrates leftmost derivation, a systematic approach that helps construct derivation trees predictably and is commonly used in parsing."
+    },
+    {
+      "id": 8,
+      "topic": "Grammar Ambiguity",
+      "question": "Why is the grammar for conditional statements considered ambiguous when dealing with nested if-then-else constructs?",
+      "options": {
+        "A": "It can generate sentences with two or more distinct derivation trees, creating uncertainty about else clause attachment",
+        "B": "It cannot generate valid conditional statements with multiple conditions",
+        "C": "It produces syntax errors for all nested conditionals",
+        "D": "It requires additional keywords that aren't defined in the grammar"
+      },
+      "correct_answer": "A",
+      "page": 8,
+      "explanation": "The grammar is ambiguous because sentences like 'if C1 then if C2 then S1 else S2' can have multiple derivation trees, creating the dangling else problem where it's unclear which 'if' the 'else' belongs to."
+    },
+    {
+      "id": 9,
+      "topic": "Semantic Description Methods",
+      "question": "How does operational semantics differ from denotational semantics in describing programming language meaning?",
+      "options": {
+        "A": "Operational semantics describes meaning through machine execution and state changes while denotational semantics uses mathematical objects and functions",
+        "B": "Operational semantics uses mathematical logic while denotational semantics uses physical computer execution",
+        "C": "Operational semantics is for syntax description while denotational semantics is for lexical analysis",
+        "D": "They are identical approaches with different historical names"
+      },
+      "correct_answer": "A",
+      "page": 10,
+      "explanation": "Operational semantics describes meaning by executing statements on machines and observing state changes, while denotational semantics maps language entities to mathematical objects using recursive function theory."
+    },
+    {
+      "id": 10,
+      "topic": "Axiomatic Semantics",
+      "question": "In the axiomatic semantics notation {P} S {Q}, what do P and Q represent and what is their significance?",
+      "options": {
+        "A": "P is the pre-condition assumed true before S executes, Q is the post-condition deduced true after S executes",
+        "B": "P is the program code and Q is the quality metric",
+        "C": "P is the parsing phase and Q is the query optimization",
+        "D": "P and Q are both post-conditions that must be simultaneously true"
+      },
+      "correct_answer": "A",
+      "page": 11,
+      "explanation": "In {P} S {Q}, P is the pre-condition that must hold before statement S executes, and Q is the post-condition that can be deduced to hold after S executes, used for program verification and correctness proofs."
+    },
+    {
+      "id": 11,
+      "topic": "Language Design Influences",
+      "question": "How did the von Neumann architecture specifically influence the design of imperative programming languages?",
+      "options": {
+        "A": "It led to variables modeling memory cells and assignment statements based on memory transfer operations",
+        "B": "It inspired functional programming with pure mathematical functions",
+        "C": "It caused languages to avoid variables and use only constants",
+        "D": "It made object-oriented programming the dominant paradigm"
+      },
+      "correct_answer": "A",
+      "page": 12,
+      "explanation": "The von Neumann architecture, with its stored-program concept and memory-CPU data transfer, influenced imperative languages to model variables as memory cells and assignment statements as piping operations between memory and CPU."
+    },
+    {
+      "id": 12,
+      "topic": "Language Implementation",
+      "question": "What distinguishes hybrid implementation mode from pure compilation and pure interpretation?",
+      "options": {
+        "A": "Hybrid mode translates to intermediate language for easy interpretation rather than direct machine code or direct source interpretation",
+        "B": "Hybrid mode compiles directly to machine code but interprets the results",
+        "C": "Hybrid mode interprets source code but compiles the output",
+        "D": "Hybrid mode uses both compilation and assembly simultaneously"
+      },
+      "correct_answer": "A",
+      "page": 13,
+      "explanation": "Hybrid mode involves translating high-level language programs into an intermediate language designed for easy interpretation, combining benefits of both compilation and interpretation."
+    },
+    {
+      "id": 13,
+      "topic": "Identifiers and Binding",
+      "question": "What are the key differences in identifier handling between languages like Java and Ada regarding case sensitivity and underscore usage?",
+      "options": {
+        "A": "Java is case-sensitive and prefers internal capitals while Ada is case-insensitive and allows underscores",
+        "B": "Both Java and Ada are strictly case-sensitive and forbid underscores",
+        "C": "Ada is case-sensitive while Java is case-insensitive",
+        "D": "Both languages treat identifiers identically in all aspects"
+      },
+      "correct_answer": "A",
+      "page": 14,
+      "explanation": "Java, C, C++ are case-sensitive and while they allow underscores, the convention is to use internal capitals (camelCase). Ada and Pascal are case-insensitive and allow underscores in identifiers."
+    },
+    {
+      "id": 14,
+      "topic": "Binding Times",
+      "question": "What is the fundamental trade-off between early binding (compile-time) and late binding (run-time) in programming languages?",
+      "options": {
+        "A": "Early binding provides efficiency while late binding provides flexibility",
+        "B": "Early binding provides flexibility while late binding provides efficiency",
+        "C": "Both provide equal efficiency but differ in memory usage",
+        "D": "Early binding is always preferable regardless of application needs"
+      },
+      "correct_answer": "A",
+      "page": 14,
+      "explanation": "Early binding at compile-time leads to more efficient execution since decisions are made beforehand, while late binding at run-time provides more flexibility since decisions can adapt to runtime conditions."
+    },
+    {
+      "id": 15,
+      "topic": "Scope and Visibility",
+      "question": "In the Java class example with methods opt() and op2(), why can't the local variables y and z declared in opt() be accessed in op2()?",
+      "options": {
+        "A": "They have local scope limited to the opt() method and are not visible outside it",
+        "B": "They are private class variables only accessible within the class but not other methods",
+        "C": "They are static variables shared across all instances",
+        "D": "They are constant values that cannot be modified"
+      },
+      "correct_answer": "A",
+      "page": 15,
+      "explanation": "Local variables declared within a method have scope limited to that method block and are not visible to other methods, unlike instance variables declared at class level which are visible throughout the class."
+    },
+    {
+      "id": 16,
+      "topic": "Static vs Dynamic Typing",
+      "question": "What distinguishes a strongly typed language from a statically typed language?",
+      "options": {
+        "A": "Statically typed means type checking at compile-time, while strongly typed means no type loopholes exist",
+        "B": "They are synonymous terms for the same concept",
+        "C": "Statically typed means no type errors, strongly typed means fast execution",
+        "D": "Statically typed languages are always strongly typed by definition"
+      },
+      "correct_answer": "A",
+      "page": 16,
+      "explanation": "Statically typed means type checking occurs at compile-time, while strongly typed means there are no loopholes in the type system - all type errors are caught either at compile-time or run-time."
+    },
+    {
+      "id": 17,
+      "topic": "Memory Allocation",
+      "question": "How do static local variables differ from automatic local variables in terms of memory allocation and lifetime?",
+      "options": {
+        "A": "Static locals retain values between function calls and have program lifetime while automatic locals are reinitialized each call",
+        "B": "Static locals are faster but automatic locals use less memory",
+        "C": "Automatic locals retain values between calls while static locals are reinitialized",
+        "D": "They are identical in behavior but have different syntax"
+      },
+      "correct_answer": "A",
+      "page": 17,
+      "explanation": "Static local variables are allocated once and retain their values between function calls, having the lifetime of the program. Automatic local variables are allocated fresh each function call and lose their values when the function returns."
+    },
+    {
+      "id": 18,
+      "topic": "References and Values",
+      "question": "In the context of reference-value binding, what is the precise distinction between L-values and R-values?",
+      "options": {
+        "A": "L-values represent storage locations (references) while R-values represent stored contents (values)",
+        "B": "L-values are left-side variables and R-values are right-side variables",
+        "C": "L-values are literal constants and R-values are variable references",
+        "D": "They are interchangeable terms for the same concept"
+      },
+      "correct_answer": "A",
+      "page": 18,
+      "explanation": "L-value refers to a storage location or reference (what can appear on left side of assignment), while R-value refers to the actual value stored at that location (what can appear on right side of assignment)."
+    },
+    {
+      "id": 19,
+      "topic": "Abstraction",
+      "question": "What fundamental problem does abstraction address in programming, and how does it achieve this?",
+      "options": {
+        "A": "It combats complexity by hiding insignificant details and emphasizing only essential attributes",
+        "B": "It increases execution speed by removing unnecessary code",
+        "C": "It reduces memory usage by compressing data representations",
+        "D": "It eliminates the need for variables and uses only constants"
+      },
+      "correct_answer": "A",
+      "page": 18,
+      "explanation": "Abstraction is a weapon against programming complexity that works by providing views of entities that include only the most significant attributes, abstracting away irrelevant details to simplify the programming process."
+    },
+    {
+      "id": 20,
+      "topic": "Abstract Data Types",
+      "question": "What are the essential characteristics that a user-defined abstract data type must provide to be comparable to language-defined types?",
+      "options": {
+        "A": "Type definition for variable declaration and set of operations for manipulation, with hidden representation",
+        "B": "Only the data representation without any operations",
+        "C": "Automatic memory management and garbage collection",
+        "D": "Built-in compiler support without programmer intervention"
+      },
+      "correct_answer": "A",
+      "page": 19,
+      "explanation": "A user-defined ADT must provide: a type definition allowing variable declaration, a set of operations for manipulating objects of the type, and hidden data representation so only the defined operations can access the data."
+    },
+    {
+
+      "id": 21,
+      "topic": "Data Structures - Linked Lists",
+      "question": "In the provided C++ linked list implementation, what is the purpose of the 'friend class List' declaration in the Node class?",
+      "options": {
+        "A": "It allows the List class to access private members of Node class directly",
+        "B": "It prevents the Node class from being used by any other classes",
+        "C": "It makes the List class inherit from Node class",
+        "D": "It creates a circular reference between List and Node classes"
+      },
+      "correct_answer": "A",
+      "page": 21,
+      "explanation": "The 'friend' declaration gives the List class special access privileges to the private data members (data and next) of the Node class, which is necessary for linked list operations."
+    },
+    {
+      "id": 22,
+      "topic": "Data Structures - Linked Lists",
+      "question": "What type of linked list is implemented by the add(char c) method in the List class, and what is its characteristic?",
+      "options": {
+        "A": "It implements a stack-like LIFO structure where new nodes are added at the head",
+        "B": "It implements a queue-like FIFO structure where new nodes are added at the tail",
+        "C": "It implements a sorted linked list where nodes are inserted in alphabetical order",
+        "D": "It implements a doubly linked list with bidirectional traversal"
+      },
+      "correct_answer": "A",
+      "page": 22,
+      "explanation": "The add method creates new nodes and makes them the new head, effectively implementing a LIFO (Last-In-First-Out) stack-like structure where the most recently added item is at the beginning."
+    },
+    {
+      "id": 23,
+      "topic": "ADT List Operations",
+      "question": "Which of the following List ADT operations would be most useful for implementing an undo functionality in an application?",
+      "options": {
+        "A": "Delete(b,i,L) - to remove the most recent action",
+        "B": "Insert(b,i,L) - to add new actions",
+        "C": "Previous(p,L) - to navigate to previous actions",
+        "D": "Last(L) - to get the most recent action"
+      },
+      "correct_answer": "A",
+      "page": 23,
+      "explanation": "The Delete operation would allow removing the most recent action from the action history list, which is essential for implementing undo functionality."
+    },
+    {
+      "id": 24,
+      "topic": "Tree Data Structures",
+      "question": "In the family tree example with Jack as root, what is the relationship between John and Jeremiah in tree terminology?",
+      "options": {
+        "A": "John is the parent of Jeremiah",
+        "B": "John and Jeremiah are siblings at the same level",
+        "C": "Jeremiah is the ancestor of John",
+        "D": "They are unrelated nodes in different subtrees"
+      },
+      "correct_answer": "A",
+      "page": 24,
+      "explanation": "John is at level 2 as a direct child of Jack, and Jeremiah is at level 3 as a direct child of John, making John the parent of Jeremiah."
+    },
+    {
+      "id": 25,
+      "topic": "Tree Properties",
+      "question": "What is the degree of the tree in the family example with Jack as root, and how is this determined?",
+      "options": {
+        "A": "Degree is 3, since Jack has three children (John, James, Jonah)",
+        "B": "Degree is 4, since John has the most grandchildren",
+        "C": "Degree is 2, since that's the most common number of children",
+        "D": "Degree is 1, since all nodes have at least one child"
+      },
+      "correct_answer": "A",
+      "page": 24,
+      "explanation": "The degree of a tree is the maximum degree of any node. Jack has 3 children, giving him degree 3, which is the highest in this tree."
+    },
+    {
+      "id": 26,
+      "topic": "Binary Trees",
+      "question": "What is the fundamental structural difference between a general tree and a binary tree?",
+      "options": {
+        "A": "Binary tree elements have exactly two subtrees (possibly empty) that are ordered, while general trees can have any number of unordered subtrees",
+        "B": "Binary trees can only store numeric data while general trees can store any data type",
+        "C": "Binary trees must be balanced while general trees have no balance requirements",
+        "D": "General trees have a maximum height limit while binary trees can grow indefinitely"
+      },
+      "correct_answer": "A",
+      "page": 25,
+      "explanation": "The key differences are: binary tree elements have exactly two subtrees (left and right, possibly empty) that are ordered, while general tree elements can have any number of subtrees that are unordered."
+    },
+    {
+      "id": 27,
+      "topic": "Tree Traversal",
+      "question": "In which tree traversal method would the root node be processed after both subtrees?",
+      "options": {
+        "A": "Postorder traversal",
+        "B": "Preorder traversal",
+        "C": "Inorder traversal",
+        "D": "Level-order traversal"
+      },
+      "correct_answer": "A",
+      "page": 25,
+      "explanation": "In postorder traversal, the algorithm processes the left subtree, then the right subtree, and finally the root node."
+    },
+    {
+      "id": 28,
+      "topic": "Expressions vs Statements",
+      "question": "What fundamentally distinguishes an expression from a statement in programming languages?",
+      "options": {
+        "A": "Expressions yield values while statements perform actions that alter program state",
+        "B": "Expressions are always mathematical while statements are always logical",
+        "C": "Statements return values while expressions do not return anything",
+        "D": "Expressions are compiled while statements are interpreted"
+      },
+      "correct_answer": "A",
+      "page": 25,
+      "explanation": "The key distinction is that expressions compute and yield values, while statements are commands that perform actions and typically alter the program state (memory locations and their values)."
+    },
+    {
+      "id": 29,
+      "topic": "Operator Precedence",
+      "question": "In Java expression evaluation, what is the correct order of operations for the expression 'a + b * c > d && e'?",
+      "options": {
+        "A": "Multiplication first, then addition, then comparison, then logical AND",
+        "B": "Logical AND first, then comparison, then addition, then multiplication",
+        "C": "Left to right regardless of operators",
+        "D": "Comparison first, then logical AND, then arithmetic operations"
+      },
+      "correct_answer": "A",
+      "page": 26,
+      "explanation": "Following Java precedence: multiplication (*) has highest precedence, then addition (+), then comparison (>), then logical AND (&&)."
+    },
+    {
+      "id": 30,
+      "topic": "Boolean Expressions",
+      "question": "What is the purpose of short-circuit evaluation in Boolean expressions, and when does it occur?",
+      "options": {
+        "A": "It avoids unnecessary evaluation when the result is already determined by the first operand",
+        "B": "It speeds up all Boolean operations by using hardware optimization",
+        "C": "It converts complex expressions into simpler equivalent forms",
+        "D": "It ensures both operands are always evaluated for consistency"
+      },
+      "correct_answer": "A",
+      "page": 27,
+      "explanation": "Short-circuit evaluation stops evaluating as soon as the result is determined: in 'A && B', if A is false, B isn't evaluated; in 'A || B', if A is true, B isn't evaluated."
+    },
+    {
+      "id": 31,
+      "topic": "Mixed-Mode Expressions",
+      "question": "How do different programming languages handle mixed-mode expressions involving integer and floating-point operands?",
+      "options": {
+        "A": "Ada forbids them, Pascal/Java allow sensible combinations with type promotion, C/C++ allow unusual combinations with potential unexpected results",
+        "B": "All languages automatically convert to the most precise type",
+        "C": "All languages require explicit type casting for any mixed-mode operations",
+        "D": "Mixed-mode expressions are syntactically invalid in all major languages"
+      },
+      "correct_answer": "A",
+      "page": 27,
+      "explanation": "Languages have different policies: Ada and Modula-2 forbid mixed-mode; Pascal and Java allow sensible combinations with automatic promotion; C and C++ allow unusual combinations that can produce unexpected results."
+    },
+    {
+      "id": 32,
+      "topic": "Assignment Statements",
+      "question": "In the assignment statement 'el = er', what must be true about 'el' for the assignment to be valid?",
+      "options": {
+        "A": "el must be an expression that yields a reference (L-value) as its result",
+        "B": "el must be a constant value that cannot be changed",
+        "C": "el must be a simple variable name without any operators",
+        "D": "el must be of the same data type as er without any conversions"
+      },
+      "correct_answer": "A",
+      "page": 27,
+      "explanation": "In assignment 'el = er', el must be an expression that gives a reference (L-value) as result, meaning it must designate a storage location that can be modified."
+    },
+    {
+      "id": 33,
+      "topic": "Assignment Compatibility",
+      "question": "What is 'widening' in the context of assignment compatibility, and which languages use this approach?",
+      "options": {
+        "A": "Automatic conversion from narrower to wider types, used by Pascal and Java for integer to float assignments",
+        "B": "Manual type conversion required by the programmer in C and C++",
+        "C": "Automatic truncation of floating-point values to integers in Fortran",
+        "D": "Runtime type checking that widens the scope of variable visibility"
+      },
+      "correct_answer": "A",
+      "page": 28,
+      "explanation": "Widening refers to automatic conversion from a narrower type (like integer) to a wider type (like float) when assigning. Pascal and Java use this approach for sensible combinations like integer to float."
+    },
+    {
+      "id": 34,
+      "topic": "Assignment Operators",
+      "question": "What is the difference between prefix (++a) and postfix (a++) increment operators in terms of evaluation order?",
+      "options": {
+        "A": "Prefix increments then uses the value, postfix uses the value then increments",
+        "B": "Prefix is faster than postfix in execution",
+        "C": "Postfix increments then uses the value, prefix uses the value then increments",
+        "D": "They are functionally identical with different syntax"
+      },
+      "correct_answer": "A",
+      "page": 28,
+      "explanation": "Prefix (++a) increments the variable first, then returns the incremented value. Postfix (a++) returns the current value first, then increments the variable."
+    },
+    {
+      "id": 35,
+      "topic": "Compound Statements",
+      "question": "How do different programming languages delimit compound statements, and what is Python's unique approach?",
+      "options": {
+        "A": "Pascal uses begin/end, C++/Java use braces {}, Python uses indentation, Ada uses explicit terminators",
+        "B": "All languages use braces {} for consistency",
+        "C": "All languages use keywords like begin/end for clarity",
+        "D": "Compound statements are not supported in most modern languages"
+      },
+      "correct_answer": "A",
+      "page": 29,
+      "explanation": "Languages use different delimiters: Pascal (begin/end), C++/Java (braces {}), Python (indentation), Ada/Fortran 90 (explicit terminators like end if)."
+    },
+    {
+      "id": 36,
+      "topic": "Control Structures",
+      "question": "What is the fundamental purpose of control structures in programming languages?",
+      "options": {
+        "A": "To control the flow of execution by choosing between alternative paths and repeating statements",
+        "B": "To manage memory allocation and deallocation automatically",
+        "C": "To define the scope and visibility of variables",
+        "D": "To handle compile-time type checking and verification"
+      },
+      "correct_answer": "A",
+      "page": 29,
+      "explanation": "Control structures manage program execution flow by providing selection (choosing paths) and iteration (repeating statements), forming the basic building blocks of program logic."
+    },
+    {
+      "id": 37,
+      "topic": "Selection Statements",
+      "question": "What are the two main types of selection statements mentioned in the notes?",
+      "options": {
+        "A": "Two-way selection (if-else) and N-way selection (switch/case)",
+        "B": "Linear selection and circular selection",
+        "C": "Static selection and dynamic selection",
+        "D": "Compile-time selection and runtime selection"
+      },
+      "correct_answer": "A",
+      "page": 29,
+      "explanation": "The two main types are: Two-way selection (if-then-else for binary choices) and N-way selection (switch/case for multiple choices)."
+    },
+    {
+      "id": 38,
+      "topic": "Control Expressions",
+      "question": "How do control expressions differ between C-based languages and languages like Ada in conditional statements?",
+      "options": {
+        "A": "C-based languages can use arithmetic expressions while Ada requires Boolean expressions",
+        "B": "Ada allows string comparisons while C-based languages only allow numeric comparisons",
+        "C": "C-based languages require Boolean expressions while Ada allows any expression type",
+        "D": "Both language families have identical requirements for control expressions"
+      },
+      "correct_answer": "A",
+      "page": 30,
+      "explanation": "C-based languages can use arithmetic expressions in control contexts (with 0=false, non-zero=true), while Ada, Java, C++ require proper Boolean expressions."
+    },
+    {
+      "id": 39,
+      "topic": "Dangling Else Problem",
+      "question": "What is the 'dangling else' problem, and how do most modern languages resolve it?",
+      "options": {
+        "A": "Ambiguity in nested if-then-else about which if an else belongs to, resolved by associating else with innermost if",
+        "B": "Missing else clauses in conditional statements, resolved by requiring else for every if",
+        "C": "Else clauses that execute unexpectedly, resolved by adding begin/end blocks",
+        "D": "Unreachable else clauses, resolved by compiler optimization"
+      },
+      "correct_answer": "A",
+      "page": 30,
+      "explanation": "The dangling else problem occurs when it's unclear which 'if' a lone 'else' belongs to in nested conditionals. Most languages resolve this by associating the else with the innermost if."
+    },
+    {
+      "id": 40,
+      "topic": "Multiple Selection",
+      "question": "What is a key characteristic of the switch statement in C, C++, and Java regarding control flow?",
+      "options": {
+        "A": "It exhibits fall-through behavior where execution continues to subsequent cases unless broken",
+        "B": "It automatically breaks after each case execution",
+        "C": "It only allows integer types as case expressions",
+        "D": "It requires all possible values to be explicitly handled"
+      },
+      "correct_answer": "A",
+      "page": 31,
+      "explanation": "The switch statement has fall-through behavior - after executing a matching case, execution continues to subsequent cases unless explicitly terminated with a break statement."
+    },
+    {
+      "id": 41,
+      "topic": "Iterative Statements",
+      "question": "What is the fundamental purpose of iterative statements, and what are the main types mentioned?",
+      "options": {
+        "A": "To repeatedly execute statements until a condition is met, using while, do-while, and for loops",
+        "B": "To execute statements once with error checking, using verify and validate constructs",
+        "C": "To execute statements in parallel, using thread and process constructs",
+        "D": "To execute statements conditionally, using if and case constructs"
+      },
+      "correct_answer": "A",
+      "page": 31,
+      "explanation": "Iterative statements allow repeated execution of statements until a condition is fulfilled. The main types are: while loops, do-while loops (test at end), and for loops (fixed iterations)."
+    },
+    {
+      "id": 42,
+      "topic": "While Loops",
+      "question": "What is the key difference between while loops and do-while loops in terms of when the condition is tested?",
+      "options": {
+        "A": "While tests condition before execution, do-while tests after execution (guaranteeing at least one execution)",
+        "B": "While tests condition during execution, do-while tests before execution",
+        "C": "Both test conditions at the same time but with different syntax",
+        "D": "While loops are infinite by default, do-while loops are finite by default"
+      },
+      "correct_answer": "A",
+      "page": 31,
+      "explanation": "While loops test the condition before the first iteration (may execute zero times), while do-while loops test after the first iteration (guarantee at least one execution)."
+    },
+    {
+      "id": 43,
+      "topic": "For Loops",
+      "question": "How does the C/C++/Java for loop structure 'for (e1; e2; e3) S' conceptually relate to a while loop?",
+      "options": {
+        "A": "It's equivalent to: e1; while (e2) { S; e3; }",
+        "B": "It's equivalent to: while (e1) { S; e2; e3; }",
+        "C": "It's equivalent to: do { S; } while (e1 && e2 && e3)",
+        "D": "It has no equivalent while loop representation"
+      },
+      "correct_answer": "A",
+      "page": 32,
+      "explanation": "The for loop 'for (e1; e2; e3) S' is exactly equivalent to: e1; while (e2) { S; e3; } where e1=initialization, e2=condition, e3=increment."
+    },
+    {
+      "id": 44,
+      "topic": "Loop Control Variables",
+      "question": "How does Ada handle the scope of for loop control variables compared to C++ and Java?",
+      "options": {
+        "A": "Ada limits scope to the loop only, while C++/Java allow declaration within or outside the loop",
+        "B": "Ada requires global declaration, while C++/Java require local declaration",
+        "C": "All three languages handle loop control variable scope identically",
+        "D": "Ada variables persist after loop, while C++/Java variables are destroyed after loop"
+      },
+      "correct_answer": "A",
+      "page": 32,
+      "explanation": "Ada restricts the control variable scope to the for statement only (not available outside), while C++ and Java allow the control variable to be declared within the for loop with flexible scoping rules."
+    },
+    {
+      "id": 45,
+      "topic": "Goto Statements",
+      "question": "Why is there general consensus against using goto statements in modern programming?",
+      "options": {
+        "A": "They create spaghetti code that's hard to understand and maintain, and modern constructs provide better alternatives",
+        "B": "They are slower than other control structures and consume more memory",
+        "C": "They are not supported in most contemporary programming languages",
+        "D": "They only work in assembly language but not high-level languages"
+      },
+      "correct_answer": "A",
+      "page": 33,
+      "explanation": "Goto statements create unstructured 'spaghetti code' that's difficult to read, debug, and maintain. Modern languages provide better alternatives like break, continue, exception handling, and structured loops."
+    },
+    {
+      "id": 46,
+      "topic": "Exception Handling",
+      "question": "What is the fundamental definition of an exception in programming languages?",
+      "options": {
+        "A": "An unusual happening that prevents operation completion, can't be resolved locally, and must be brought to invoker's attention",
+        "B": "Any error that occurs during program execution regardless of severity",
+        "C": "Only critical system errors that cause program termination",
+        "D": "Warnings and informational messages during compilation"
+      },
+      "correct_answer": "A",
+      "page": 33,
+      "explanation": "An exception is an unusual condition that: prevents operation completion, cannot be resolved in local context, and must be brought to the attention of the operation's invoker through raising/handling mechanisms."
+    },
+    {
+      "id": 47,
+      "topic": "Exception Terminology",
+      "question": "What is the difference between 'raising' an exception (Ada/Delphi) and 'throwing' an exception (C++/Java)?",
+      "options": {
+        "A": "They are synonymous terms used by different language communities for the same concept",
+        "B": "Raising is for compile-time errors, throwing is for runtime errors",
+        "C": "Raising is reversible, throwing is fatal",
+        "D": "They represent completely different error handling mechanisms"
+      },
+      "correct_answer": "A",
+      "page": 33,
+      "explanation": "'Raising' (Ada, Delphi) and 'throwing' (C++, Java) are different terminology used by different language communities for the same fundamental concept of signaling an exceptional condition."
+    },
+    {
+      "id": 48,
+      "topic": "Try-Catch Blocks",
+      "question": "What is the purpose of the try-catch block structure in exception handling?",
+      "options": {
+        "A": "try block contains code that might throw exceptions, catch block handles specific exception types",
+        "B": "try block handles exceptions, catch block contains risky code",
+        "C": "Both blocks work together to prevent exceptions from occurring",
+        "D": "try block compiles code, catch block executes it safely"
+      },
+      "correct_answer": "A",
+      "page": 34,
+      "explanation": "The try block encloses code that might throw exceptions. When an exception occurs, execution jumps to the matching catch block that handles that specific exception type."
+    },
+    {
+      "id": 49,
+      "topic": "Exception Declarations",
+      "question": "What is the significance of the 'throws' clause in Java method declarations?",
+      "options": {
+        "A": "It declares that a method may throw exceptions that are not caught within the method",
+        "B": "It prevents the method from throwing any exceptions during execution",
+        "C": "It automatically handles all exceptions within the method",
+        "D": "It optimizes exception handling for better performance"
+      },
+      "correct_answer": "A",
+      "page": 34,
+      "explanation": "The 'throws' clause in Java method declarations indicates that the method may throw specified exceptions that are not caught and handled within the method itself, requiring callers to handle them."
+    },
+    {
+      "id": 50,
+      "topic": "Type Equivalence",
+      "question": "What is the fundamental difference between name equivalence and structural equivalence for type matching?",
+      "options": {
+        "A": "Name equivalence requires same type names, structural equivalence requires same internal structure",
+        "B": "Name equivalence is for primitive types, structural equivalence for user-defined types",
+        "C": "Name equivalence is runtime, structural equivalence is compile-time",
+        "D": "They are identical concepts with different implementation"
+      },
+      "correct_answer": "A",
+      "page": 34,
+      "explanation": "Name equivalence means two variables have the same type only if they were declared with the same type name. Structural equivalence means two variables have the same type if their internal structures are identical, regardless of naming."
+    },
+    {
+      "id": 51,
+      "topic": "Procedural Abstraction",
+      "question": "How do procedures contribute to program readability and logical structure?",
+      "options": {
+        "A": "They expose logical structure through abstraction levels, with main program defining outer structure and lower levels providing details",
+        "B": "They hide all program logic making it impossible to understand",
+        "C": "They only improve execution speed but not readability",
+        "D": "They duplicate code across multiple abstraction levels"
+      },
+      "correct_answer": "A",
+      "page": 35,
+      "explanation": "Procedures enable abstraction levels: main program defines outer structure, successive lower levels provide computational details, making programs more readable by exposing logical structure."
+    },
+    {
+      "id": 52,
+      "topic": "Parameter Passing",
+      "question": "What is the fundamental difference between pass-by-value and pass-by-reference parameter passing?",
+      "options": {
+        "A": "Pass-by-value passes a copy (modifications don't affect original), pass-by-reference passes the original (modifications affect original)",
+        "B": "Pass-by-value is for input parameters, pass-by-reference is for output parameters",
+        "C": "Pass-by-value is faster, pass-by-reference is slower",
+        "D": "They are identical in behavior but different in syntax"
+      },
+      "correct_answer": "A",
+      "page": 35,
+      "explanation": "Pass-by-value: a copy of the value is passed, modifications inside function don't affect original. Pass-by-reference: the original variable is passed, modifications affect the original."
+    },
+    {
+      "id": 53,
+      "topic": "Activation Records",
+      "question": "What information is typically stored in an activation record when a procedure is called?",
+      "options": {
+        "A": "Actual parameters, return address, return value, local data, and stack management information",
+        "B": "Only the procedure name and line number for debugging",
+        "C": "Global variables and system configuration data",
+        "D": "The entire program source code for interpretation"
+      },
+      "correct_answer": "A",
+      "page": 35,
+      "explanation": "Activation records typically contain: actual parameters, number of arguments, return address, return value, old stack pointer, and local data for the function/procedure."
+    },
+    {
+      "id": 54,
+      "topic": "Syntax Analysis",
+      "question": "What is the primary output of the syntax analysis (parsing) phase in compilation?",
+      "options": {
+        "A": "A syntax tree that reflects the program structure",
+        "B": "A list of tokens from lexical analysis",
+        "C": "Optimized machine code ready for execution",
+        "D": "A symbol table with variable information"
+      },
+      "correct_answer": "A",
+      "page": 35,
+      "explanation": "Syntax analysis takes tokens from lexical analysis and produces a syntax tree (parse tree) that reflects the grammatical structure of the program according to the language's grammar rules."
+    },
+    {
+      "id": 55,
+      "topic": "Semantic Analysis",
+      "question": "What types of errors does semantic analysis typically detect?",
+      "options": {
+        "A": "Consistency violations like undeclared variables or type mismatches",
+        "B": "Syntax errors like missing semicolons or mismatched parentheses",
+        "C": "Lexical errors like invalid characters or misspelled keywords",
+        "D": "Runtime errors like division by zero or null pointer dereferences"
+      },
+      "correct_answer": "A",
+      "page": 35,
+      "explanation": "Semantic analysis detects consistency violations such as: variables used but not declared, type mismatches (using boolean as function pointer), and other context-sensitive errors that syntax analysis cannot catch."
+    },
+    {
+      "id": 56,
+      "topic": "Language Design Tradeoffs",
+      "question": "What is meant by 'language design tradeoffs' and why are they necessary?",
+      "options": {
+        "A": "Compromises between conflicting criteria like reliability vs execution cost, required because ideal features often conflict",
+        "B": "Trading memory usage for disk space in language implementation",
+        "C": "Exchanging syntax features between different programming languages",
+        "D": "Balancing the number of keywords against reserved words"
+      },
+      "correct_answer": "A",
+      "page": 13,
+      "explanation": "Language design tradeoffs involve compromises between conflicting design criteria (reliability vs performance, flexibility vs safety) because ideal language features often conflict with each other and cannot all be maximized simultaneously."
+    },
+    {
+      "id": 57,
+      "topic": "Memory Management",
+      "question": "What is 'garbage' in the context of memory management, and how do different languages handle it?",
+      "options": {
+        "A": "Unused dynamically allocated memory; Pascal/C++ use manual deletion, Java uses automatic garbage collection",
+        "B": "Memory leaks in static variables; handled by compiler optimization",
+        "C": "Uninitialized variables; detected by runtime checks",
+        "D": "Fragmented heap memory; resolved by memory compaction"
+      },
+      "correct_answer": "A",
+      "page": 18,
+      "explanation": "Garbage refers to unused memory locations that were dynamically allocated but no longer accessible. Pascal and C++ require manual memory management (delete), while Java provides automatic garbage collection."
+    },
+    {
+      "id": 59,
+      "topic": "Object-Oriented Languages",
+      "question": "What fundamental shift in emphasis distinguishes object-oriented languages from procedural languages?",
+      "options": {
+        "A": "OOP emphasizes data while procedural programming emphasizes algorithms",
+        "B": "OOP emphasizes speed while procedural emphasizes readability",
+        "C": "OOP emphasizes compilation while procedural emphasizes interpretation",
+        "D": "OOP emphasizes syntax while procedural emphasizes semantics"
+      },
+      "correct_answer": "A",
+      "page": 2,
+      "explanation": "Object-oriented programming shifts emphasis from algorithms (procedural) to data, organizing programs around objects that encapsulate both data and behavior rather than around procedures that operate on data."
+    },
+    {
+      "id": 60,
+      "topic": "Formal Language Description",
+      "question": "Why is providing a concise yet understandable description of a programming language difficult but essential?",
+      "options": {
+        "A": "It must serve diverse audiences with different backgrounds while being precise enough for implementation",
+        "B": "Programming languages are too simple to require formal description",
+        "C": "Only compiler writers need language descriptions, making them specialized documents",
+        "D": "Informal descriptions are always sufficient for language understanding"
+      },
+      "correct_answer": "A",
+      "page": 2,
+      "explanation": "Language description is challenging because it must serve diverse audiences (beginners to compiler writers) with different backgrounds, yet be precise enough for correct implementation, while remaining understandable to all stakeholders."
+    
+    }
+  ]
+}
